@@ -46,6 +46,18 @@
     <Compile Update="Module04\Aufgabe3_MatrizenRechner\MatrizenRechnerForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Module05\Aufgabe1_Leseliste\LeselisteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Module05\Aufgabe2_HauptstadtLexikon\HauptstadtLexikonForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Module05\Aufgabe3_InventarVerwaltung\InventarVerwaltungForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Module05\Aufgabe4_HaeufigkeitsAnalyse\HaeufigkeitsAnalyseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 
 </Project>

@@ -29,5 +29,11 @@ internal class Program
     //Application.Run(new ZbW.ProgrammingFoundationShort.MeineLoesungen.Module04.Aufgabe2_Wortzaehler.WortzaehlerForm());
     //Application.Run(new ZbW.ProgrammingFoundationShort.MeineLoesungen.Module04.Aufgabe3_MatrizenRechner.MatrizenRechnerForm());
 
+    // ---- Modul 05 ----
+    //Application.Run(new ZbW.ProgrammingFoundationShort.MeineLoesungen.Module05.Aufgabe1_Leseliste.LeselisteForm());
+    Application.Run(new ZbW.ProgrammingFoundationShort.MeineLoesungen.Module05.Aufgabe2_HauptstadtLexikon.HauptstadtLexikonForm());
+    // Application.Run(new ZbW.ProgrammingFoundationShort.MeineLoesungen.Module05.Aufgabe3_InventarVerwaltung.InventarVerwaltungForm());
+    // Application.Run(new ZbW.ProgrammingFoundationShort.MeineLoesungen.Module05.Aufgabe4_HaeufigkeitsAnalyse.HaeufigkeitsAnalyseForm());
+
   }
 }
