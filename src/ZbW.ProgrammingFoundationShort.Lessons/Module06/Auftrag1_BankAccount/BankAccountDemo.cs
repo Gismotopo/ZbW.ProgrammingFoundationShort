@@ -20,10 +20,25 @@ public static class BankAccountDemo
     //         var konto1 = new BankAccount("Anna", 1000m);
     //         var konto2 = new BankAccount("Bob");
 
+    var konto1 = new BankAccount("Anna", 1000m);
+    var konto2 = new BankAccount("Bob");
+
+
     // TODO 2: Transaktionen durchführen
     //         konto1.Deposit(200m);
     //         bool erfolg = konto1.Withdraw(1500m); // soll false zurückgeben
 
+
+    konto1.Deposit(200m);
+    bool erfolg = konto1.Withdraw(1500m);
+
+
     // TODO 3: ToString() aufrufen und ausgeben
+
+    Console.WriteLine(konto1.ToString());
+    Console.WriteLine(erfolg.ToString());
+    Console.WriteLine(konto2.ToString());
+
+
   }
 }

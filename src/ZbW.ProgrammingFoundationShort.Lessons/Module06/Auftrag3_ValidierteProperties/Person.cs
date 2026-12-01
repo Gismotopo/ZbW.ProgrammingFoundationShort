@@ -17,7 +17,9 @@ public class Person
     set
     {
       // TODO: if empty -> throw ArgumentException
+      if (value == string.Empty) { throw new ArgumentException(("Bitte ein Name definieren")) ;  }
       _name = value;
+      
     }
   }
 
@@ -28,6 +30,7 @@ public class Person
     set
     {
       // TODO: if < 0 || > 120 -> throw ArgumentOutOfRangeException
+      if ( value < 0 || value > 120) { throw new ArgumentOutOfRangeException("Aler ausserhalb des Berreiches"); }
       _age = value;
     }
   }
@@ -39,11 +42,19 @@ public class Person
     set
     {
       // TODO: if !Contains("@") -> throw ArgumentException
+      if (!(value.Contains("@"))) { throw new ArgumentException("Keine Gültige Mail"); }
       _email = value;
     }
   }
 
   // TODO: Konstruktor mit name, age und email ergänzen.
+
+  public Person(string name, int age, string email)
+  {
+    Name = name;
+    Age = age;
+    Email = email;
+  }
 
   public override string ToString()
   {

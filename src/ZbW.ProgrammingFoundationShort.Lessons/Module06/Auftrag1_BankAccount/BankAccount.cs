@@ -18,24 +18,38 @@ public class BankAccount
   public BankAccount(string owner, decimal initialBalance = 0)
   {
     // TODO: Owner und Balance setzen (initialBalance >= 0 prüfen)
-    throw new NotImplementedException("TODO: Konstruktor implementieren");
+    Owner = owner;
+    Balance = initialBalance;
+
+    //throw new NotImplementedException("TODO: Konstruktor implementieren");
   }
 
   public void Deposit(decimal amount)
   {
     // TODO: Betrag > 0 prüfen, Balance erhöhen
-    throw new NotImplementedException("TODO: Deposit implementieren");
+    if (Balance > 0) { Balance += amount; }
+    else { Balance = amount; }
+
+    //throw new NotImplementedException("TODO: Deposit implementieren");
   }
 
   public bool Withdraw(decimal amount)
   {
     // TODO: Betrag > 0 und <= Balance prüfen, Balance reduzieren, true/false zurückgeben
-    throw new NotImplementedException("TODO: Withdraw implementieren");
+    if (amount > 0 && amount <= Balance)
+    {
+      Balance -= amount;
+      return true;
+    }
+    return false;
+    //throw new NotImplementedException("TODO: Withdraw implementieren");
   }
 
   public override string ToString()
   {
     // TODO: $"[{Owner}] Saldo: {Balance:F2} CHF"
-    throw new NotImplementedException("TODO: ToString implementieren");
+    return $"[{Owner}] Saldo: {Balance:F2} CHF";
+
+    //throw new NotImplementedException("TODO: ToString implementieren");
   }
 }
